@@ -1,0 +1,44 @@
+@charset "utf-8";
+/* Theme 1 */
+
+.landingHeader #logo {
+	border-right:0;
+	margin:0
+}
+
+/*.cityCat > ul > li > a {
+	color: #333;
+}
+.cityCat > ul > li > a:hover {
+	color: #55bf39;
+}*/
+.lang {
+    top: 50%;
+    position: relative;
+    transform: translate3d(0, -50%, 0);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* END CSS */

@@ -1,0 +1,25 @@
+$primary:           #e53030;
+$warning: 			#fd7e14;
+$dark: 				#0d1927;
+$prefix:			'dbizle-';
+$bootstrap-family:	'bootstrap-icons';	
+$start: 			left !default;
+$end: 				right !default;
+
+@font-face {
+	font-family:'Gordita';
+	src:url('../fonts/Gordita-Regular.otf');
+	font-weight: 400;
+}
+@font-face {
+	font-family:'Gordita';
+	src:url('../fonts/Gordita-Medium.otf');
+	font-weight: 500;
+}
+@font-face {
+	font-family:'Gordita';
+	src:url('../fonts/Gordita-Bold.otf');
+	font-weight: 600;
+}
+
+@import '../node_modules/bootstrap/scss/bootstrap'; 
