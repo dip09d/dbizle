@@ -1,4 +1,4 @@
-import "../globals.css";
+// import "../globals.css";
 import Script from "next/script";
 import { Metadata } from "next";
 import { ToastProvider } from "@/context/toastContext/toastContext";
@@ -18,9 +18,10 @@ export default async function RootLayout({ children, params }) {
       <head>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossOrigin="anonymous"></link>
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"></link>
-        <link rel="stylesheet" href="/assets/css/global.ltr.css" />
+        {/* <link rel="stylesheet" href="/assets/css/global.ltr.css" /> */}
         <link rel="stylesheet" href={`/assets/css/style_${locale || en}.css`} />
-        <link rel="stylesheet" href="/assets/css/style.css" />
+        {/* <link rel="stylesheet" href="/assets/css/style.css" /> */}
+        <link rel="stylesheet" href="/assets/css/globals.css" />
 
       </head>
       <body id="wrapper">

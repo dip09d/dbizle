@@ -1,7 +1,7 @@
 import useForm from '@/hoocks/useForm';
 import React, { useState } from 'react';
 
-const PersonalDetails = ({ profileData }) => {
+const PersonalDetails = ({ profileData, style }) => {
   const { formData, setFormData, handleChange, checkRequiredValidation, errors } = useForm(profileData?.personalDetails);
   const [isEditing, setIsEditing] = useState(false);
 
@@ -18,7 +18,7 @@ const PersonalDetails = ({ profileData }) => {
 
 
   return (
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.personal_details}`}>
       <div className="headline d-flex">
         <h4>Personal Details</h4>
         <a
@@ -26,7 +26,7 @@ const PersonalDetails = ({ profileData }) => {
           className="gray ico float-end edit_agent_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
       {!isEditing && (

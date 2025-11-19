@@ -4,7 +4,7 @@ import useToggle from '@/hoocks/useToggle';
 import React, { useState } from 'react'
 import { default_profile_image } from '@/constants'; 
 
-const BasicInfo = ({ profileData }) => {
+const BasicInfo = ({ profileData , style}) => {
   const { formData, setFormData, handleChange, resetForm, errors, checkRequiredValidation } = useForm(profileData?.basic);
   const [isEditing, setIsEditing] = useState(false);
   const { value: toggleValue, toggle, closeToggle } = useToggle({ profilePicModal: false });
@@ -24,7 +24,7 @@ const BasicInfo = ({ profileData }) => {
 
   return (
     <>
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.basic_info}`}>
       <div className="headline d-flex">
         <h4>Basic Information</h4>
         <a
@@ -32,7 +32,7 @@ const BasicInfo = ({ profileData }) => {
           className="gray ico float-end edit_account_info"
           onClick={(e) => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
       <div className="content with-padding">
@@ -51,7 +51,7 @@ const BasicInfo = ({ profileData }) => {
                 className="edit_logo_btn btn btn-light btn-circle text-primary"
                 onClick={() => toggle("profilePicModal")}
               >
-                <i className="ri-pencil-fill"></i>
+                <i className="bi bi-pencil-fill"></i>
               </a>
             </div>
           </div>

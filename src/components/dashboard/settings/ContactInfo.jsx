@@ -1,7 +1,8 @@
 "use client"
 import React, { useState } from 'react'
 import BasicInfo from '../jobs/job-seaker-profile/BasicInfo';
-
+import style from '../jobs/job-seaker-profile/jobseaker.module.css'
+import contactStyle from './settings.module.css'
 
 
 const basicInfo = {
@@ -23,9 +24,9 @@ const ContactInfo = () => {
         <>
             {/* Personal Information */}
 
-            <BasicInfo profileData={profileData} />
+            <BasicInfo profileData={profileData} style={style} />
             {/* Location Section */}
-            <div className="dashboard-box mt-4">
+            <div className={`dashboard-box mt-4 ${contactStyle.location}`}>
                 <div className="headline d-flex">
                     <h4>Location</h4>
                     <a
@@ -36,7 +37,7 @@ const ContactInfo = () => {
                         }
                         title="Edit"
                     >
-                        <i className="ri-pencil-fill"></i>
+                        <i className="bi bi-pencil-fill"></i>
                     </a>
                 </div>
 

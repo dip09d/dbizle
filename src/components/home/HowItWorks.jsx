@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import React from "react";
+import style from "./home.module.css"
 
 export default function HowItWorks() {
   const steps = [
@@ -27,7 +28,7 @@ export default function HowItWorks() {
   ];
 
   return (
-    <section className="section">
+    <section className={`${style.how_it_works} section`}>
       <div className="container-lg">
         <div className="section-headline centered">
           <h3>How it works</h3>

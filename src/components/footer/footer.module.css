@@ -1,0 +1,105 @@
+.full_footer {
+    overflow: hidden;
+    z-index: 100;
+    position: relative;
+}
+
+.full_footer {
+    background-color: #fff;
+    color: #212529;
+}
+
+.full_footer :global(.footer-middle-section) {
+    padding: 2rem 0;
+    position: relative;
+}
+
+.full_footer :global(.footer-links h5) {
+    color: #212529;
+    margin-bottom: 1rem;
+}
+
+.full_footer :global(.footer-links ul) {
+    margin-bottom: 0;
+}
+
+.full_footer :global(.footer-links > ul li) {
+    margin-bottom: 0;
+}
+
+.full_footer :global(.footer-links > ul > li a) {
+    color: #212529;
+    color: #000;
+    display: inline-block;
+    font-size: 0.875rem;
+    position: relative;
+    z-index: 100;
+    margin: 5px 0;
+}
+
+.full_footer :global(.footer-links > ul li:first-child a) {
+    margin-top: 0;
+}
+
+.full_footer :global(.footer-links > ul > li a span) {
+    display: inline-block;
+    position: relative;
+}
+
+.full_footer :global(.footer-links > ul > li a span)::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background-color: #e53030;
+    height: 1px;
+    display: block;
+    transition: all 0.25s, opacity 0.2s;
+    z-index: -1;
+    border-radius: 3px;
+    opacity: 0.5;
+    width: 0;
+}
+
+.full_footer :global(.footer-links h5) {
+    color: #212529;
+    margin-bottom: 1rem;
+}
+
+.full_footer :global(.footer-links .footer-social-links) {
+    list-style: none;
+}
+
+.full_footer :global(.footer-links .footer-social-links li) {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+}
+
+.full_footer :global(.footer-links .footer-social-links) {
+    list-style: none;
+}
+
+.full_footer :global(.footer-links .footer-social-links li a) {
+    font-size: 1.25rem;
+    border-radius: 5rem;
+    height: 32px;
+    width: 32px;
+    text-align: center;
+    color: #212529;
+    display: inline-block;
+    transition: 0.3s;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.full_footer :global(.footer-bottom-section) {
+    background-color: #fff;
+    padding: 0.75rem 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+.full_footer p {
+    margin: 0;
+}

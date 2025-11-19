@@ -1,0 +1,239 @@
+.dashboard_staistics :global(.fun-fact) {
+    background-color: #fff;
+    color: #212529;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border-radius: 4px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    height: auto;
+    transition: 0.3s;
+
+}
+
+.dashboard_staistics :global(.fun-fact .fun-fact-text) {
+    flex: 1;
+}
+
+.dashboard_staistics :global(.fun-fact .fun-fact-text p) {
+    margin-bottom: 0.5rem;
+}
+
+.dashboard_staistics :global(.fun-fact .fun-fact-text h4) {
+    margin-bottom: 0;
+}
+
+.dashboard_staistics :global(.fun-fact .fun-fact-icon) {
+    border-radius: 50%;
+    flex: 0 0 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.dashboard_job {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+
+.dashboard_job :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.dashboard_job :global(.headline h3) {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 0;
+}
+
+.dashboard_job :global(.dashboard-box-list) {
+    box-shadow: none;
+    margin: 0;
+}
+
+.dashboard_job :global(.dashboard-box-list) {
+    box-shadow: none;
+    margin: 0;
+}
+
+.dashboard_job :global(.dashboard-box-list > li) {
+    border-bottom: 1px solid #e4e4e4;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    flex-flow: row wrap;
+    transition: 0.3s;
+}
+
+.dashboard_job :global(.dashboard-box-list ul > li) {
+    position: relative;
+}
+
+.dashboard_job :global(.job-listing) {
+    display: block;
+    border-radius: 4px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    margin-bottom: 35px;
+    background-color: #fff;
+    transition: 0.3s;
+    position: relative;
+}
+
+.dashboard_job :global(.job-listing) {
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.dashboard_job :global(.job-listing .job-listing-details) {
+    box-shadow: none;
+    padding: 0;
+    align-items: center;
+    flex: 1;
+}
+
+.dashboard_job :global(.job-listing .job-listing-details) {
+    box-shadow: none;
+    padding: 0;
+    align-items: center;
+    flex: 1;
+}
+
+
+.dashboard_job :global(.job-listing .job-listing-details) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.dashboard_job :global(.job-listing .job-listing-details) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.dashboard_job :global(.job-listing .job-listing-details .job-listing-description) {
+    padding-top: 0;
+}
+
+.dashboard_job :global(.job-listing .job-listing-details .job-listing-description) {
+    flex: 1;
+}
+
+.dashboard_job :global(.job-listing h3.job-listing-title) {
+    font-size: 1rem;
+}
+
+.dashboard_job :global(.job-listing .job-listing-details h3 a) {
+    color: #6c757d;
+}
+
+.dashboard_job :global(.dashboard-status-button.green) {
+    background: #e0f5d7;
+    color: #449626;
+}
+
+.dashboard_job :global(.dashboard-status-button.green) {
+    background: #e0f5d7;
+    color: #449626;
+}
+
+.dashboard_job :global(.dashboard-status-button) {
+    color: #fff;
+    border-radius: 3px;
+    font-size: 0.75rem;
+    line-height: 1rem;
+    padding: 3px 6px;
+    display: inline-block;
+    position: relative;
+    top: -2px;
+    margin-inline-start: 5px;
+}
+
+
+.dashboard_job :global(.job-listing .job-listing-footer) {
+    background-color: #f9f9f9;
+    padding: 15px 20px;
+    border-radius: 0 0 4px 4px;
+    position: relative;
+}
+
+.dashboard_job :global(.job-listing .job-listing-footer) {
+    background-color: transparent;
+    font-size: 0.875rem;
+    padding: 0;
+    border-radius: 0;
+}
+
+.dashboard_job :global(.job-listing .job-listing-footer ul) {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dashboard_job :global(.job-listing .job-listing-footer ul li) {
+    display: inline-block;
+    margin-inline-end: 14px;
+    color: #777;
+}
+
+.dashboard_job :global(ul > li) {
+    position: relative;
+}
+
+.dashboard_job :global(.buttons-to-right) {
+    right: 1rem;
+}
+
+.dashboard_job :global(.buttons-to-right) {
+    position: absolute;
+    transition: 0.3s;
+}
+
+.dashboard_job :global(.buttons-to-right) {
+    position: absolute;
+    transition: 0.3s;
+}
+
+.dashboard_chart {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.dashboard_chart :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.dashboard_chart :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.dashboard_chart :global(.chart) {
+    padding: 20px 20px 17px 18px;
+}

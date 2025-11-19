@@ -1,5 +1,6 @@
 "use client";
 import React, { useState } from "react";
+import style from './enquiry.module.css'
 const EnquiryList = () => {
     const [enquiries, setEnquiries] = useState([
         {
@@ -71,7 +72,7 @@ const EnquiryList = () => {
     };
 
     return (
-        <div className="dashboard-box">
+        <div className={`dashboard-box ${style.enquiry}`}>
             {/* Headline */}
             <div className="headline">
                 <h4>
@@ -92,19 +93,19 @@ const EnquiryList = () => {
                                         <div className="job-listing-footer">
                                             <ul className="inline-list mb-2">
                                                 <li>
-                                                    <i className="ri-user-line text-primary"></i>{" "}
+                                                    <i className="bi-person text-primary"></i>{" "}
                                                     {enq.name}
                                                 </li>
                                                 <li>
-                                                    <i className="ri-phone-line text-primary"></i>{" "}
+                                                    <i className="bi-telephone text-primary"></i>{" "}
                                                     {enq.phone}
                                                 </li>
                                                 <li>
-                                                    <i className="ri-information-2-line text-primary"></i>{" "}
+                                                    <i className="bi bi-info-circle text-primary"></i>{" "}
                                                     Enquiry For {enq.enquiryFor}
                                                 </li>
                                                 <li>
-                                                    <i className="ri-calendar-line text-primary"></i>{" "}
+                                                    <i className="bi bi-calendar text-primary"></i>{" "}
                                                     {enq.date}
                                                 </li>
                                             </ul>

@@ -1,0 +1,304 @@
+.dealership_info {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.dealership_info :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dealership_info :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.dealership_info :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.dealership_info :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.dealership_info :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.dealership_info :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.dealership_info :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.dealership_info :global(.form-floating > .form-control:focus ~ label::after),
+.dealership_info :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.dealership_info :global(.form-floating > .form-control-plaintext ~ label::after).dealership_info :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+
+.contact_info {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.contact_info :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contact_info :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.contact_info :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.contact_info :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.contact_info :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.contact_info :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.contact_info :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.contact_info :global(.form-floating > .form-control:focus ~ label::after),
+.contact_info :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.contact_info :global(.form-floating > .form-control-plaintext ~ label::after).contact_info :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+
+.business_address {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.business_address :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.business_address :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.business_address :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.business_address :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.business_address :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.business_address :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.business_address :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.business_address :global(.form-floating > .form-control:focus ~ label::after),
+.business_address :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.business_address :global(.form-floating > .form-control-plaintext ~ label::after).business_address :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+
+
+.digital_presence {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.digital_presence :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.digital_presence :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.digital_presence :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.digital_presence :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.digital_presence :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.digital_presence :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.digital_presence :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.digital_presence :global(.form-floating > .form-control:focus ~ label::after),
+.digital_presence :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.digital_presence :global(.form-floating > .form-control-plaintext ~ label::after).digital_presence :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+
+.document_upload {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.document_upload :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.document_upload :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.document_upload :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.document_upload :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.document_upload :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.document_upload :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.document_upload :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.document_upload :global(.form-floating > .form-control:focus ~ label::after),
+.document_upload :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.document_upload :global(.form-floating > .form-control-plaintext ~ label::after).document_upload :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}

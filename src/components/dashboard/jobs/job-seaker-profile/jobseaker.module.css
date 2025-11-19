@@ -1,0 +1,388 @@
+.basic_info {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.basic_info :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.basic_info :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.basic_info :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.basic_info :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.basic_info :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.basic_info :global(.avatar-wrapper) {
+    position: relative;
+    width: 96px;
+    height: 96px;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: none;
+    transition: all 0.3s ease;
+}
+
+.basic_info :global(#logo) {
+    display: inline-block;
+    height: 100%;
+    vertical-align: top;
+}
+
+.basic_info :global(.avatar-wrapper img) {
+    display: block;
+    height: auto;
+    max-width: 100%;
+}
+
+.basic_info :global(.avatar-wrapper .edit_logo_btn) {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    padding: 2px;
+    transform: translateX(-50%) translatey(-50%);
+    display: none;
+}
+
+.basic_info :global(.btn-circle) {
+    width: 2rem;
+    height: 2rem;
+    text-align: center;
+    padding: 0;
+    line-height: 1.428571429;
+    border-radius: 2rem;
+}
+
+.basic_info :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.basic_info :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.carrer_info {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.carrer_info :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.carrer_info :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.carrer_info :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.carrer_info :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.carrer_info :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.carrer_info :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.carrer_info :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.skill_info {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.skill_info :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.skill_info :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.skill_info :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.skill_info :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.skill_info :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.skill_info :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.education_info {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.education_info :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.education_info :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.education_info :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+
+.education_info :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.education_info :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+
+.education_info :global(.fieldset-group-form) {
+    border: 1px solid rgba(0, 0, 0, 0.175);
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+.education_info :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+.certificate {
+
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.certificate :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.certificate :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.certificate :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.certificate :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.certificate :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.certificate :global(.fieldset-group-form) {
+    border: 1px solid rgba(0, 0, 0, 0.175);
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+.certificate :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+.resume {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.resume :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.resume :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.resume :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.resume :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.resume :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.resume :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.resume :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.resume :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+
+.work_experience {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.work_experience :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.work_experience :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.work_experience :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.work_experience :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.work_experience :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.work_experience :global(.fieldset-group-form) {
+    border: 1px solid rgba(0, 0, 0, 0.175);
+    margin-bottom: 1rem;
+    padding: 1rem;
+}
+
+.work_experience :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}

@@ -1,0 +1,249 @@
+.filter_parent :global(.filter-container) {
+    margin-bottom: 1rem;
+    padding-block: 0.75rem;
+}
+
+.filter_parent :global(.filterTop) {
+    position: relative;
+    width: 100%;
+    z-index: 100;
+}
+
+.filter_parent :global(.filter-header) {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.filter_parent :global(.filter-header > h3) {
+    margin-bottom: 0;
+}
+
+.filter_parent :global(.filter-container form) {
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 0.3rem;
+    padding-block: 0.5rem;
+}
+
+.filter_parent :global(.select-dropdown.search-box) {
+    border-inline-end: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 0 0.5rem;
+    position: relative;
+}
+
+
+.filter_parent :global(.select-dropdown.search-box)::before {
+    content: "";
+    position: absolute;
+    top: -0.5rem;
+    height: calc(100% + 1rem);
+    width: 100%;
+}
+
+.filter_parent :global(.select-dropdown.search-box)::before {
+    left: 0;
+}
+
+.filter_parent :global(.select-dropdown.search-box > h6) {
+    font-size: 0.75rem;
+    margin-bottom: 0;
+    position: absolute;
+    top: 0;
+}
+
+.filter_parent :global(.select-dropdown.search-box > h6) {
+    left: 7px;
+}
+
+.filter_parent :global(.dropdown) {
+    position: relative;
+}
+
+
+.filter_parent :global(.select-dropdown .btn-form-control) {
+    background-color: #fff;
+    border-color: rgba(0, 0, 0, 0.1);
+    color: #212529;
+    min-width: 80px;
+    padding-inline-end: 2rem;
+    text-align: start;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    min-height: 44px;
+    padding-block: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.filter_parent :global(.select-dropdown.search-box .btn-form-control) {
+    background: none;
+    border: none;
+    min-height: 46px;
+    padding-inline: 0;
+    padding-top: 1.25rem;
+}
+
+.filter_parent :global(.select-dropdown .btn-form-control)::after {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+
+.filter_parent :global(.select-dropdown .btn-form-control)::after {
+    right: 0.5rem;
+}
+
+.filter_parent :global(.select-dropdown .dropdown-menu) {
+    max-width: 100%;
+    min-width: 25rem;
+}
+
+.filter_parent :global(.select-dropdown .dropdown-menu .scrollY) {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 1rem;
+}
+
+.filter_parent :global(.select-dropdown.search-box) {
+    border-inline-end: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 0 0.5rem;
+    position: relative;
+}
+
+.filter_parent :global(.select-dropdown.search-box)::before {
+    content: "";
+    position: absolute;
+    top: -0.5rem;
+    height: calc(100% + 1rem);
+    width: 100%;
+}
+
+.filter_parent :global(.select-dropdown.search-box)::before {
+    left: 0;
+}
+
+.filter_parent :global(.select-dropdown.search-box > h6) {
+    font-size: 0.75rem;
+    margin-bottom: 0;
+    position: absolute;
+    top: 0;
+}
+
+.filter_parent :global(.select-dropdown.search-box > h6) {
+    left: 7px;
+}
+
+.filter_parent :global(.input-with-icon) {
+    display: block;
+    position: relative;
+}
+
+.filter_parent :global(.select-dropdown .btn-form-control) {
+    background-color: #fff;
+    border-color: rgba(0, 0, 0, 0.1);
+    color: #212529;
+    min-width: 80px;
+    padding-inline-end: 2rem;
+    text-align: start;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    min-height: 44px;
+    padding-block: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.filter_parent :global(.select-dropdown.search-box .btn-form-control) {
+    background: none;
+    border: none;
+    min-height: 46px;
+    padding-inline: 0;
+    padding-top: 1.25rem;
+}
+
+.filter_parent :global(.input-with-icon) {
+    display: block;
+    position: relative;
+}
+
+.filter_parent :global(.filter-container .row article:last-child .search-box) {
+    border-inline-end: none;
+}
+
+.filter_parent :global(.select-dropdown .dropdown-menu) {
+    max-width: 100%;
+    min-width: 25rem;
+}
+
+.filter_parent :global(.select-dropdown .dropdown-menu .scrollY) {
+    max-height: 200px;
+    overflow-y: auto;
+    padding: 1rem;
+}
+
+.filter_parent :global(.btn-group.btn-group-light .btn) {
+    justify-content: center;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    background-color: #fff;
+    border-color: rgba(0, 0, 0, 0.1);
+    color: #212529;
+    position: relative;
+    z-index: inherit;
+}
+
+.filter_parent :global(.btn-group.btn-group-light .btn-check:checked + .btn-outline-light) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-color: rgba(229, 48, 48, 0.5);
+    color: #e53030;
+}
+
+.filter_parent :global(.breadcrumb) {
+    align-items: center;
+    font-size: 0.875rem;
+}
+
+.filter_parent :global(.breadcrumb .breadcrumb-item a) {
+    color: #212529;
+}
+
+.filter_parent :global(.breadcrumb-item + .breadcrumb-item) {
+    padding-left: 0.5rem;
+}
+
+.filter_parent :global(.sort-by) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    position: relative;
+}
+
+.filter_parent :global(.sort-by.sortby-group .sortby-group-text) {
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-inline-end: 0;
+    color: #212529;
+    font-size: 0.875rem;
+    height: 30px;
+    padding: 0.25rem 0.75rem;
+    padding-inline-end: 0;
+}
+
+.filter_parent :global(select.selectpicker) {
+    display: none !important;
+}
+
+
+
+
+@media (min-width: 992px) {
+    .filter_parent :global(.filter-container) {
+        display: block !important;
+        margin-bottom: 0;
+    }
+}

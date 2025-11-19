@@ -1,6 +1,7 @@
 "use client";
 import useForm from '@/hoocks/useForm';
 import React, { useState } from 'react'
+import style from './company.module.css'
 
 const CompanyProfileContainer = () => {
     const { formData, setFormData, handleChange, checkRequiredValidation, errors } = useForm({
@@ -18,7 +19,7 @@ const CompanyProfileContainer = () => {
     });
     const [isEditing, setIsEditing] = useState(false);
     return (
-        <div className="dashboard-box">
+        <div className={`dashboard-box ${style.company_profile}`}>
             <div className="headline d-flex">
                 <h4>Company Details</h4>
                 <a
@@ -27,7 +28,7 @@ const CompanyProfileContainer = () => {
                     title="Edit"
                     onClick={() => setIsEditing(!isEditing)}
                 >
-                    <i className="ri-pencil-fill"></i>
+                    <i className="bi bi-pencil-fill"></i>
                 </a>
             </div>
 
@@ -48,7 +49,7 @@ const CompanyProfileContainer = () => {
                                 aria-label="Change avatar"
                                 title="Change avatar"
                             >
-                                <i className="ri-pencil-fill"></i>
+                                <i className="bi bi-pencil-fill"></i>
                             </a>
                         </div>
                     </div>

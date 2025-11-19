@@ -1,7 +1,7 @@
 import useForm from '@/hoocks/useForm'
 import React, { useState } from 'react'
 
-const Resume = ({ profileData }) => {
+const Resume = ({ profileData , style}) => {
   const { formData, setFormData, handleChange, checkRequiredValidation, errors } = useForm(profileData?.resume)
   const [isEditing, setIsEditing] = useState(false);
 
@@ -67,7 +67,7 @@ const Resume = ({ profileData }) => {
 
 
   return (
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.resume}`}>
       <div className="headline d-flex">
         <h4>Resume</h4>
         <a
@@ -75,7 +75,7 @@ const Resume = ({ profileData }) => {
           className="gray ripple-effect ico float-end edit_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
       {!isEditing && (
@@ -137,12 +137,12 @@ const Resume = ({ profileData }) => {
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      <i className="ri-file-pdf-2-fill fs-2"></i> {formData?.fileName}
+                      <i className="bi bi-filetype-pdf fs-2"></i> {formData?.fileName}
                     </a>
                   </div>
                   <div className="col-sm-6 text-end">
                     <button type="button" className="btn btn-sm btn-danger">
-                      <i className="ri-delete-bin-fill"></i>
+                      <i className="bi bi-trash-fill"></i>
                     </button>
                   </div>
                 </div>
@@ -160,7 +160,7 @@ const Resume = ({ profileData }) => {
                   </div>
                   <div className="col-sm-6 text-end">
                     <button type="button" className="btn btn-sm btn-danger">
-                      <i className="ri-delete-bin-fill"></i>
+                      <i className="bi bi-trash-fill"></i>
                     </button>
                   </div>
                 </div>

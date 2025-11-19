@@ -5,7 +5,7 @@ import ContactInfo from './ContactInfo';
 import BusinessAddress from './BusinessAddress';
 import DocumentUpload from './DocumentUpload';
 import DigitalPresence from './DigitalPresence';
-
+import style from './cardealer.module.css'
 const profileData = {
   dealershipInfo: {
     formtype: "cardealer_details",
@@ -79,11 +79,11 @@ const profileData = {
 const CarDealerProfileContainer = () => {
   return (
     <>
-      <DealershipInfo profileData={profileData} />
-      <ContactInfo profileData={profileData} />
-      <BusinessAddress profileData={profileData} />
-      <DocumentUpload profileData={profileData} />
-      <DigitalPresence profileData={profileData} />
+      <DealershipInfo profileData={profileData} style={style} />
+      <ContactInfo profileData={profileData} style={style}/>
+      <BusinessAddress profileData={profileData} style={style}/>
+      <DocumentUpload profileData={profileData} style={style}/>
+      <DigitalPresence profileData={profileData} style={style} />
     </>
   )
 }

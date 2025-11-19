@@ -8,7 +8,7 @@ const dummyOptions = [
     { value: 'vanilla', label: 'Vanilla' },
   ];
 
-const Skills = ({ profileData }) => {
+const Skills = ({ profileData,style }) => {
   const { formData, setFormData, handleChange, resetForm, errors, checkRequiredValidation } = useForm(profileData?.skills);
   const [isEditing, setIsEditing] = useState(false);
 
@@ -36,7 +36,7 @@ const Skills = ({ profileData }) => {
   const options = formData?.skills_list ? formData.skills_list : [...dummyOptions];
 
   return (
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.skill_info}`}>
       <div className="headline d-flex">
         <h4>Skill Details</h4>
         <a
@@ -44,7 +44,7 @@ const Skills = ({ profileData }) => {
           className="gray ico float-end edit_skills_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
 

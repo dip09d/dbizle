@@ -3,21 +3,17 @@ import PopularCategories from "./PopularCategory";
 import PopularSection from "./PopularSection";
 import HowItWorks from "./HowItWorks";
 import DownloadSection from "./DownloadSection";
-import CategoryList from "@/app/[locale]/layouts/header/CategoryList";
-import { getData } from "@/libs/getData";
 import Header from "../header/Header";
 import Footer from "../footer/Footer";
-export default async function HomeComponent({ data: categories, categories: populerCategories, cookieStore, t }) {
-  const { data: categories_ads, error } = await getData({
-    url: "/get_popular_caretory_ads",
-  });
-  const { data: states } = await getData({ url: "/get_all_location" });
-  const popularCategories = categories_ads?.popular_caretory_ads || categories_ads || [];
+import style from "./home.module.css"
+
+export default async function HomeComponent({ data: categories, categories: populerCategories, cookieStore, states, t }) {
+
+  const popularCategories = populerCategories?.popular_caretory_ads || populerCategories || [];
   return (
     <>
-      <Header cookieStore={cookieStore} />
-      <CategoryList categoryList={categories} />
-      <Banner categoryList={categories} t={t} />
+      <Header cookieStore={cookieStore} categoryList={categories} />
+       <Banner categoryList={categories} t={t} style={style} /> 
       <PopularCategories categoryList={populerCategories} />
       {popularCategories.map((category) => (
         <PopularSection
@@ -26,10 +22,10 @@ export default async function HomeComponent({ data: categories, categories: popu
           title={category.category_name}
           ads={category.ads}
         />
-      ))}
+      ))} 
 
       <HowItWorks />
-      <DownloadSection />
+      <DownloadSection /> 
       <Footer states={states} categoryList={categories} />
     </>
   );

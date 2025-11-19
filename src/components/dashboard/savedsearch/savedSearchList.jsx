@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { callApi } from "@/utils/callApi";
 import Link from "next/link";
 import { Modal, Button, Spinner } from "react-bootstrap";
+import style from './savesearch.module.css'
 
 export default function SavedSearch() {
   const [searchList, setSearchList] = useState([]);
@@ -52,7 +53,7 @@ export default function SavedSearch() {
 
   return (
     <>
-      <div className="dashboard-box">
+      <div className={`dashboard-box ${style.save_search}`}>
         <div className="headline">
           <h5>Saved Search</h5>
         </div>

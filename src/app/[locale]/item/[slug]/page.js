@@ -7,17 +7,18 @@ import MainDetails from "@/components/details/ProfileDetails";
 import ProfileDetails from "@/components/details/MainDetails";
 import { getData } from "@/libs/getData";
 import { cookies } from "next/headers";
+import style from "./details.module.css"
+
+
 export default async function ItemPage({ params }) {
 
     const cookieStore = await cookies();
     const authToken = cookieStore.get('authToken')?.value || '';
     const { slug } = await params;
     const { data, error } = await getData({ url: `/get_ads_details?project_url=${slug}`, cookieStore });
-    // jjlet dynamicUrl = [];
     const appendCategoryToArray = (location, category) => {
         const categoryArray = [];
 
-        // Generate location URL if location exists
         if (location?.state_name && location?.location_state) {
             let stateUrl = `${location.state_name}-sl-${location.location_state}`;
             categoryArray.push({
@@ -29,7 +30,6 @@ export default async function ItemPage({ params }) {
         }
 
 
-        // Generate category URL
         let categoryUrl = "";
         if (
             category.category_name &&
@@ -45,7 +45,6 @@ export default async function ItemPage({ params }) {
             });
         }
 
-        // Generate subcategory URL (includes category URL)
         if (
             category.category_subchild_name &&
             category.category_subchild_id &&
@@ -63,7 +62,6 @@ export default async function ItemPage({ params }) {
             });
         }
 
-        // Generate sub-subcategory URL (includes category and subcategory URLs)
         if (
             category.category_sub_subchild_name &&
             category.category_sub_subchild_key
@@ -80,9 +78,7 @@ export default async function ItemPage({ params }) {
             });
         }
 
-        // setBrowsingResultIn(categoryArray);
         return categoryArray
-        // console.log('categoryArray',categoryArray)
     };
 
 
@@ -90,7 +86,7 @@ export default async function ItemPage({ params }) {
     return (
         <>
             <Header cookieStore={cookieStore} />
-            <section className="section pt-3">
+            <section className={`${style.section} section pt-3`}>
                 <div className="container-lg">
                     <div className="row">
                         <aside className="col-xxl-9 col-lg-8 col-12">
@@ -130,7 +126,6 @@ export default async function ItemPage({ params }) {
                             {Array.isArray(data?.projectData?.project_files) &&
                                 data.projectData.project_files.length > 0 ? (
                                 <>
-                                    {/* Main Image */}
                                     <article className="col-md-8">
                                         <a
                                             className="d-block mb-3"
@@ -182,8 +177,8 @@ export default async function ItemPage({ params }) {
                     </div>
 
                     <div className="row ad-details">
-                        <ProfileDetails data={data} />
-                        <MainDetails data={data} authToken={authToken} />
+                        <ProfileDetails data={data} style={style} />
+                        <MainDetails data={data} authToken={authToken} style={style} />
                     </div>
                 </div>
             </section>

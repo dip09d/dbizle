@@ -2,7 +2,7 @@
 import useForm from "@/hoocks/useForm";
 import React, { useState } from "react";
 
-const DocumentUpload = ({ profileData }) => {
+const DocumentUpload = ({ profileData, style }) => {
   const { formData, setFormData, handleChange, errors } = useForm(profileData?.documents || []);
   const [isEditing, setIsEditing] = useState(false);
 
@@ -61,7 +61,7 @@ const DocumentUpload = ({ profileData }) => {
   };
 
   return (
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.document_upload}`}>
       <div className="headline d-flex">
         <h4>Document Uploads</h4>
         <a
@@ -69,7 +69,7 @@ const DocumentUpload = ({ profileData }) => {
           className="gray ico float-end edit_cardealer_documents_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
 
@@ -184,16 +184,16 @@ const DocumentUpload = ({ profileData }) => {
                             className="btn btn-danger"
                             onClick={() => handleRemoveDoc(doc.id)}
                           >
-                            <i className="ri-delete-bin-5-fill"></i>
+                            <i className="bi bi-trash"></i>
                           </button>
                         </div>
 
                         {doc.file && (
                           <div className="col-12 mb-3">
-                            <div className="d-flex align-items-center gap-3">
+                            <div className="d-flex align-items-center justify-content-between mb-3">
                               <strong>
                                 {doc.docType
-                                  ? `${doc.docType.replace("_", " ")}:`
+                                  ? `${doc.docType.replace("_", " ").toUpperCase()}:`
                                   : "File:"}
                               </strong>
                               {doc.file.file_ext === "pdf" ? (

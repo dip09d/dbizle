@@ -3,6 +3,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import { callApi } from "@/utils/callApi";
 import { ads_noimage } from "@/constants";
+import style from './ads.module.css'
 const MyadsList = () => {
     const [ads, setAds] = useState([]);
     const [activeTab, setActiveTab] = useState("all");
@@ -57,7 +58,7 @@ const MyadsList = () => {
 
     return (
         <>
-            <div className="dashboard-box">
+            <div className={`dashboard-box ${style.ads}`}>
                 <div className="headline"><h4>My Advertisement</h4></div>
 
                 {/* Tabs */}

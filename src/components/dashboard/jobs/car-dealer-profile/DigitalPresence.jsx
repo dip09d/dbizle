@@ -2,7 +2,7 @@
 import useForm from "@/hoocks/useForm";
 import React, { useState } from "react";
 
-const DigitalPresence = ({ profileData }) => {
+const DigitalPresence = ({ profileData, style }) => {
   const {
     formData,
     setFormData,
@@ -32,7 +32,7 @@ const handleCancel = () => {
 }
 
   return (
-    <div className="dashboard-box mb-0">
+    <div className={`dashboard-box mb-0 ${style.digital_presence}`}>
       <div className="headline d-flex">
         <h4>Digital Presence</h4>
         <a
@@ -40,7 +40,7 @@ const handleCancel = () => {
           className="gray ico float-end edit_cardealer_digital_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
 

@@ -10,7 +10,7 @@ const countryOptions = [
   { val: 'uni', name: 'USA' },
 ];
 
-const Education = ({ profileData }) => {
+const Education = ({ profileData, style }) => {
   const { formData, setFormData, handleChange, checkRequiredValidation, errors } = useForm({
     education: profileData?.education || [
       { country: 'ARE', university: 'University of Delhi', degree: 'Graduate', startYear: '2000', endYear: '2002' },
@@ -32,8 +32,8 @@ const Education = ({ profileData }) => {
 
   const handleValueChange = (value, name, i) => {
     const edArr = formData?.education?.map((ed, index) => {
-      if(index == i) {
-        return { ...ed, [name]: value}
+      if (index == i) {
+        return { ...ed, [name]: value }
       } else {
         return ed
       }
@@ -44,7 +44,7 @@ const Education = ({ profileData }) => {
         education: edArr
       }
     })
-  } 
+  }
 
   const handleRemoveEducation = (index) => {
     setFormData(prev => ({
@@ -60,7 +60,7 @@ const Education = ({ profileData }) => {
   };
 
   return (
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.education_info}`}>
       <div className="headline d-flex">
         <h4>Education</h4>
         <a
@@ -68,7 +68,7 @@ const Education = ({ profileData }) => {
           className="gray ripple-effect ico float-end edit_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
 
@@ -105,117 +105,119 @@ const Education = ({ profileData }) => {
         <>
           <div className="content with-padding">
             {formData.education?.length > 0 && formData.education.map((edu, index) => (
-              <div className="row gx-3 mb-3" key={index}>
-                <div className="col-md-3 col-sm-6">
-                  <div className="form-floating mb-4">
-                    <select
-                      className="form-select"
-                      name={`country`}
-                      value={edu.country}
-                      onChange={(e) =>
-                        handleValueChange(e.target.value, `country`, index)
-                      }
+              <fieldset className='fieldset-group-form'>
+                <div className="row gx-3 mb-3" key={index}>
+                  <div className="col-md-3 col-sm-6">
+                    <div className="form-floating mb-4">
+                      <select
+                        className="form-select"
+                        name={`country`}
+                        value={edu.country}
+                        onChange={(e) =>
+                          handleValueChange(e.target.value, `country`, index)
+                        }
+                      >
+                        <option value="">-Select-</option>
+                        {countryOptions.map((opt) => (
+                          <option value={opt.val} key={opt.val}>
+                            {opt.name}
+                          </option>
+                        ))}
+                      </select>
+                      <label>Country</label>
+                      {errors?.education?.[index]?.country && (
+                        <span className="text-danger">{errors.education[index].country}</span>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="col-md-3 col-sm-6">
+                    <div className="form-floating mb-4">
+                      <input
+                        type="text"
+                        className="form-control"
+                        name={`university`}
+                        value={edu.university}
+                        onChange={(e) =>
+                          // handleChange('education', index, 'university', e.target.value)
+                          handleValueChange(e.target.value, `university`, index)
+                        }
+                      />
+                      <label>University/College Name</label>
+                      {errors?.education?.[index]?.university && (
+                        <span className="text-danger">{errors.education[index].university}</span>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="col-md-2 col-sm-6">
+                    <div className="form-floating mb-4">
+                      <input
+                        type="text"
+                        className="form-control"
+                        name={`degree`}
+                        value={edu.degree}
+                        onChange={(e) =>
+                          // handleChange('education', index, 'degree', e.target.value)
+                          handleValueChange(e.target.value, `degree`, index)
+                        }
+                      />
+                      <label>Degree</label>
+                      {errors?.education?.[index]?.degree && (
+                        <span className="text-danger">{errors.education[index].degree}</span>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="col-md-2 col-6">
+                    <div className="form-floating mb-4">
+                      <input
+                        type="text"
+                        className="form-control"
+                        name={`startYear`}
+                        value={edu.startYear}
+                        onChange={(e) =>
+                          // handleChange('education', index, 'startYear', e.target.value)
+                          handleValueChange(e.target.value, `startYear`, index)
+                        }
+                      />
+                      <label>Start Year</label>
+                      {errors?.education?.[index]?.startYear && (
+                        <span className="text-danger">{errors.education[index].startYear}</span>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="col-md-2 col-6">
+                    <div className="form-floating mb-4">
+                      <input
+                        type="text"
+                        className="form-control"
+                        name={`endYear`}
+                        value={edu.endYear}
+                        onChange={(e) =>
+                          // handleChange('education', index, 'endYear', e.target.value)
+                          handleValueChange(e.target.value, `endYear`, index)
+                        }
+                      />
+                      <label>End Year</label>
+                      {errors?.education?.[index]?.endYear && (
+                        <span className="text-danger">{errors.education[index].endYear}</span>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="col-md-auto col-sm-6 d-flex align-items-center">
+                    <button
+                      type="button"
+                      className="btn btn-danger mt-1"
+                      onClick={() => handleRemoveEducation(index)}
                     >
-                      <option value="">-Select-</option>
-                      {countryOptions.map((opt) => (
-                        <option value={opt.val} key={opt.val}>
-                          {opt.name}
-                        </option>
-                      ))}
-                    </select>
-                    <label>Country</label>
-                    {errors?.education?.[index]?.country && (
-                      <span className="text-danger">{errors.education[index].country}</span>
-                    )}
+                      <i className="ri-delete-bin-fill fs-5"></i>
+                    </button>
                   </div>
                 </div>
-
-                <div className="col-md-3 col-sm-6">
-                  <div className="form-floating mb-4">
-                    <input
-                      type="text"
-                      className="form-control"
-                      name={`university`}
-                      value={edu.university}
-                      onChange={(e) =>
-                        // handleChange('education', index, 'university', e.target.value)
-                        handleValueChange(e.target.value, `university`, index)
-                      }
-                    />
-                    <label>University/College Name</label>
-                    {errors?.education?.[index]?.university && (
-                      <span className="text-danger">{errors.education[index].university}</span>
-                    )}
-                  </div>
-                </div>
-
-                <div className="col-md-2 col-sm-6">
-                  <div className="form-floating mb-4">
-                    <input
-                      type="text"
-                      className="form-control"
-                      name={`degree`}
-                      value={edu.degree}
-                      onChange={(e) =>
-                        // handleChange('education', index, 'degree', e.target.value)
-                        handleValueChange(e.target.value, `degree`, index)
-                      }
-                    />
-                    <label>Degree</label>
-                    {errors?.education?.[index]?.degree && (
-                      <span className="text-danger">{errors.education[index].degree}</span>
-                    )}
-                  </div>
-                </div>
-
-                <div className="col-md-2 col-6">
-                  <div className="form-floating mb-4">
-                    <input
-                      type="text"
-                      className="form-control"
-                      name={`startYear`}
-                      value={edu.startYear}
-                      onChange={(e) =>
-                        // handleChange('education', index, 'startYear', e.target.value)
-                        handleValueChange(e.target.value, `startYear`, index)
-                      }
-                    />
-                    <label>Start Year</label>
-                    {errors?.education?.[index]?.startYear && (
-                      <span className="text-danger">{errors.education[index].startYear}</span>
-                    )}
-                  </div>
-                </div>
-
-                <div className="col-md-2 col-6">
-                  <div className="form-floating mb-4">
-                    <input
-                      type="text"
-                      className="form-control"
-                      name={`endYear`}
-                      value={edu.endYear}
-                      onChange={(e) =>
-                        // handleChange('education', index, 'endYear', e.target.value)
-                        handleValueChange(e.target.value, `endYear`, index)
-                      }
-                    />
-                    <label>End Year</label>
-                    {errors?.education?.[index]?.endYear && (
-                      <span className="text-danger">{errors.education[index].endYear}</span>
-                    )}
-                  </div>
-                </div>
-
-                <div className="col-md-auto col-sm-6 d-flex align-items-center">
-                  <button
-                    type="button"
-                    className="btn btn-danger mt-1"
-                    onClick={() => handleRemoveEducation(index)}
-                  >
-                    <i className="ri-delete-bin-fill fs-5"></i>
-                  </button>
-                </div>
-              </div>
+              </fieldset>
             ))}
 
             <button

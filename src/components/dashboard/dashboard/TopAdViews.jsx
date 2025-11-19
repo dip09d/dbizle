@@ -11,7 +11,7 @@ import {
 
 Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip, Legend);
 
-const TopAdViewsChart = () => {
+const TopAdViewsChart = ({ style }) => {
   const chartRef = useRef(null);
 
   useEffect(() => {
@@ -91,7 +91,7 @@ const TopAdViewsChart = () => {
   }, []);
 
   return (
-    <div className="dashboard-box main-box-in-row mb-0">
+    <div className={`dashboard-box main-box-in-row mb-0 ${style.dashboard_chart}`}>
       <div className="headline">
         <h4>Your Top Ad Views</h4>
       </div>

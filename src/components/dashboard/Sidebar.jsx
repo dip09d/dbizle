@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
-
+import style from './sidebar.module.css'
 export default function Sidebar({ isJobCompany, isCandidate }) {
   const pathname = usePathname();
   const [openMenu, setOpenMenu] = useState("");
@@ -32,7 +32,14 @@ export default function Sidebar({ isJobCompany, isCandidate }) {
     carDealerProfile: "/jobs/car-dealer-profile",
   };
 
-  const isActive = (path) => (pathname === path ? "active" : "");
+  const isActive = (path) => {
+    const parts = pathname.split("/").filter(Boolean);
+
+    const withoutLocale = "/" + parts.slice(1).join("/");
+
+    return withoutLocale === path ? "active" : "";
+  };
+
   const isSubmenuActive = (paths) => paths.some((p) => pathname === p);
 
   useEffect(() => {
@@ -66,7 +73,7 @@ export default function Sidebar({ isJobCompany, isCandidate }) {
 
   return (
     <aside className="col-xl-3 col-lg-4 col-12">
-      <div className="dashboard-sidebar">
+      <div className={style.dashboard_sidebar}>
         <div className="dashboard-sidebar-inner p-0">
           <div className="dashboard-nav-container">
             <div className="dashboard-nav">
@@ -88,8 +95,8 @@ export default function Sidebar({ isJobCompany, isCandidate }) {
                         links.companyJobs,
                         links.allApplications,
                       ])
-                          ? "active-submenu"
-                          : ""
+                        ? "active-submenu"
+                        : ""
                         } ${openMenu === "recruiter" ? "active-submenu" : ""}`}
                     >
                       <a href="#" onClick={() => toggleMenu("recruiter")}>
@@ -121,8 +128,8 @@ export default function Sidebar({ isJobCompany, isCandidate }) {
                         links.jobSeekerProfile,
                         links.appliedJobs,
                       ])
-                          ? "active-submenu"
-                          : ""
+                        ? "active-submenu"
+                        : ""
                         } ${openMenu === "seeker" ? "active-submenu" : ""}`}
                     >
                       <a href="#" onClick={() => toggleMenu("seeker")}>
@@ -170,8 +177,8 @@ export default function Sidebar({ isJobCompany, isCandidate }) {
                 <ul>
                   <li
                     className={`${isSubmenuActive([links.myAds, links.postAd])
-                        ? "active-submenu"
-                        : ""
+                      ? "active-submenu"
+                      : ""
                       } ${openMenu === "advertisement" ? "active-submenu" : ""}`}
                   >
                     <a href="#" onClick={() => toggleMenu("advertisement")}>
@@ -200,8 +207,8 @@ export default function Sidebar({ isJobCompany, isCandidate }) {
                       links.carDealerProfile,
                       links.companyProfile,
                     ])
-                        ? "active-submenu"
-                        : ""
+                      ? "active-submenu"
+                      : ""
                       } ${openMenu === "profile" ? "active-submenu" : ""}`}
                   >
                     <a href="#" onClick={() => toggleMenu("profile")}>
@@ -234,8 +241,8 @@ export default function Sidebar({ isJobCompany, isCandidate }) {
                       links.accountInfo,
                       links.passwordSecurity,
                     ])
-                        ? "active-submenu"
-                        : ""
+                      ? "active-submenu"
+                      : ""
                       } ${openMenu === "settings" ? "active-submenu" : ""}`}
                   >
                     <a href="#" onClick={() => toggleMenu("settings")}>

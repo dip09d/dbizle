@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import { callApi } from '@/utils/callApi';
+import style from './job.module.css'
 
 const JobListing = () => {
   const [jobs, setJobs] = useState([]);
@@ -27,7 +28,7 @@ const JobListing = () => {
   }, []);
 
   return (
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.job}`}>
       {/* Headline */}
       <div className="headline">
         <h4>Job Listing</h4>
@@ -62,9 +63,8 @@ const JobListing = () => {
                           {job.project_title}
                         </a>
                         <span
-                          className={`dashboard-status-button ${
-                            job.status === "Active" ? "green" : "red"
-                          }`}
+                          className={`dashboard-status-button ${job.status === "Active" ? "green" : "red"
+                            }`}
                         >
                           {job.status}
                         </span>

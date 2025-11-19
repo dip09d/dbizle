@@ -4,13 +4,16 @@ import Link from "next/link";
 import React from "react";
 import { category_icon_image_path } from "@/constants";
 import { category_main_url_path } from "@/constants";
+import style from "./home.module.css"
+import { truncateWords } from "@/utils/truncketWord";
+
 export default function Card({ data }) {
     if (!data) return null;
 
     return (
         <>
             {/* Desktop View */}
-            <article className="col-xl-3 col-md-4 col-sm-6 col-6 d-none d-sm-block">
+            <article className={`${style.category_popular} col-xl-3 col-md-4 col-sm-6 col-6 d-none d-sm-block`}>
                 <div className="card category-popular border-0 shadow-sm">
                     <div className="card-body">
                         <h5 className="catName mb-3">
@@ -36,7 +39,7 @@ export default function Card({ data }) {
                         <ul className="list list-1 small">
                             {data.ads.slice(0, 4).map((sub, i) => (
                                 <li key={i}>
-                                    <Link href={sub?.project_url}>{sub?.project_title}</Link>
+                                    <Link href={sub?.project_url}>{truncateWords(sub?.project_title, 5)}</Link>
                                 </li>
                             ))}
                         </ul>

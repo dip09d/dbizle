@@ -1,0 +1,154 @@
+.enquiry {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.enquiry :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.enquiry :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.enquiry :global(ul.dashboard-box-list) {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.enquiry :global(.dashboard-box-list) {
+    box-shadow: none;
+}
+
+.enquiry :global(ul.dashboard-box-list > li:last-child) {
+    box-shadow: none;
+}
+
+.enquiry :global(ul.dashboard-box-list > li) {
+    border-bottom: 1px solid #e4e4e4;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    flex-flow: row wrap;
+    transition: 0.3s;
+}
+
+.enquiry :global(ul > li) {
+    position: relative;
+}
+
+.enquiry :global(.job-listing) {
+    display: block;
+    border-radius: 4px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    margin-bottom: 35px;
+    background-color: #fff;
+    transition: 0.3s;
+    position: relative;
+}
+
+.enquiry :global(.job-listing) {
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.enquiry :global(.job-listing .job-listing-details) {
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.enquiry :global(.job-listing .job-listing-details) {
+    box-shadow: none;
+    padding: 0;
+    align-items: center;
+    flex: 1;
+
+}
+
+.enquiry :global(.job-listing .job-listing-details .job-listing-description) {
+
+    padding-top: 0;
+}
+
+.enquiry :global(.job-listing .job-listing-details .job-listing-description) {
+
+    flex: 1;
+}
+
+.enquiry :global(.job-listing h5.job-listing-title) {
+
+    font-size: 1rem;
+}
+
+.enquiry :global(.job-listing .job-listing-footer) {
+    background-color: #f9f9f9;
+    padding: 15px 20px;
+    border-radius: 0 0 4px 4px;
+    position: relative;
+
+}
+
+.enquiry :global(.job-listing .job-listing-footer) {
+    background-color: transparent;
+    font-size: 0.875rem;
+    padding: 0;
+    border-radius: 0;
+
+}
+
+.enquiry :global(.job-listing .job-listing-footer ul) {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+}
+
+.enquiry :global(ul.inline-list > li) {
+    display: inline-block;
+    margin-inline-end: 15px;
+
+}
+
+.enquiry :global(.job-listing .job-listing-footer ul li) {
+    display: inline-block;
+    margin-inline-end: 14px;
+    color: #777;
+
+}
+
+.enquiry :global(ul > li) {
+    position: relative;
+
+}
+
+.enquiry :global(.dropdown) {
+    position: relative;
+
+}
+
+.enquiry :global(.dropdown-menu > li > a) {
+    display: block;
+    clear: both;
+    font-weight: normal;
+    line-height: 21px;
+    color: #6c757d;
+    border-radius: 4px;
+}

@@ -4,7 +4,7 @@ import PersonalDetails from './PersonalDetails';
 import BusinessDetails from './BusinessDetails';
 import ProfetionalDetails from './ProfetionalDetails';
 import VerificationDetails from './VerificationDetails';
-
+import style from './agent.module.css';
 const profileData = {
     personalDetails: {
         brokerName: 'Asharam',
@@ -53,10 +53,10 @@ const profileData = {
 const AgentProfileContainer = () => {
     return (
         <>
-            <PersonalDetails profileData={profileData} />
-            <BusinessDetails profileData={profileData} />
-            <ProfetionalDetails profileData={profileData} />
-            <VerificationDetails profileData={profileData} />
+            <PersonalDetails profileData={profileData} style={style} />
+            <BusinessDetails profileData={profileData} style={style} />
+            <ProfetionalDetails profileData={profileData} style={style} />
+            <VerificationDetails profileData={profileData} style={style} />
         </>
     )
 }

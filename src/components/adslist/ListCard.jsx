@@ -3,6 +3,8 @@ import Image from 'next/image'
 import NumberEnqueryModal from '../modals/NumberEnqueryModal';
 import useForm from '@/hoocks/useForm';
 import { ads_noimage } from "@/constants";
+import style from "./listCard.module.css"
+
 const ListCard = ({ ad }) => {
     const { formData: numberData, setFormData: setNumberData } = useForm({});
     const [showNumber, setShowNumber] = useState(null);
@@ -39,12 +41,12 @@ const ListCard = ({ ad }) => {
 
     return (
         <>
-            <article className="card card-ads ads-list-view border-0 shadow-sm task-listing1">
+            <article className={`${style.list_card} card card-ads ads-list-view border-0 shadow-sm task-listing1`}>
                 <div className="row gx-0">
                     <div className="col-md-3 col-12">
                         <div className="card-image">
                             <span className="total-ad-pic">
-                                <i className="ri-image-fill"></i>{ad?.total_image || 0}
+                                <i className="bi bi-image-fill"></i>{ad?.total_image || 0}
                             </span>
                             <div id="carouselExampleIndicators" className="carousel slide">
                                 <div className="carousel-inner">
@@ -54,6 +56,7 @@ const ListCard = ({ ad }) => {
                                                 className="card-img-top"
                                                 src={ad?.project_image || ads_noimage}
                                                 alt="Need freshers candidate for accounting finance.(also 6-12 mnth)"
+                                                loading='lazy'
                                             />
                                         </a>
                                     </div>
@@ -101,11 +104,11 @@ const ListCard = ({ ad }) => {
                             <div className="d-flex mt-2">
                                 <div>
                                     <button className="btn btn-primary-light me-1" id="contact_phone_21568" onClick={() => handleViewNumber('phone', ad?.project_id)}>
-                                        <i className="ri-phone-line"></i>
+                                        <i className="bi bi-telephone"></i>
                                         <span>{phoneNumber || "Phone"}</span>
                                     </button>
                                     <button className="btn btn-success-light" id="contact_whatsapp_21568" onClick={() => handleViewNumber('whatsapp', ad?.project_id)}>
-                                        <i className="ri-whatsapp-line"></i>
+                                        <i className="bi bi-whatsapp"></i>
                                         <span>{whatsappNumber || "Whatsapp"}</span>
                                     </button>
                                 </div>

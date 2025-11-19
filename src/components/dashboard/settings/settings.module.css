@@ -1,0 +1,91 @@
+.location {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.location :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.location :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.location :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.location :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.location :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.location :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.location :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after) 
+,.location :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+
+.password {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.password :global(.headline.d-flex) {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.password :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+
+.password :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.password :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.password :global(.content.with-padding) {
+    padding: 1rem;
+}

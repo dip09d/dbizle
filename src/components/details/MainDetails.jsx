@@ -1,5 +1,5 @@
 "use client"
-import React from 'react'
+import React, { useEffect } from 'react'
 import Link from 'next/link';
 import Image from 'next/image';
 import { useState } from "react";
@@ -18,6 +18,7 @@ const MainDetails = ({ data, authToken }) => {
     const overviewItems = components.filter(item => item.visible_in_detail === "0");
     const is_favorite = data?.is_favorite;
     const [loading, setLoading] = useState(false);
+    const [isSticky, setIsSticky] = useState(false);
     const pathname = usePathname();
     const fullUrl = `${process.env.NEXT_PUBLIC_SITE_URL}${pathname}`;
 
@@ -28,6 +29,19 @@ const MainDetails = ({ data, authToken }) => {
     const [showJobModal, setShowJobModal] = useState(false);
     const [jobApplied, setJobApplied] = useState(data?.is_applied);
     const product_title = data?.projectData?.project?.project_title;
+
+
+    useEffect(() => {
+        if (typeof window != 'undefined') {
+            const handleScroll = () => {
+                setIsSticky(window.scrollY > 0);
+            };
+
+            window.addEventListener("scroll", handleScroll);
+
+            return () => window.removeEventListener("scroll", handleScroll);
+        }
+    }, []);
 
     const handleApplyJob = () => {
         if (authToken != '') {
@@ -155,9 +169,72 @@ const MainDetails = ({ data, authToken }) => {
         });
     };
 
+    const styleObject = isSticky ? { position: "fixed", top: 0 } : {}
 
     return (
         <>
+            <div id="stick-sticky-wrapper" className={isSticky ? "sticky-wrapper is-sticky" : "sticky-wrapper"}>
+                <div
+                    className="filterTop bg-white page-details"
+                    id="stick"
+                    style={styleObject}
+                >
+                    <div className="container-lg">
+                        <div className="row align-items-center">
+                            <aside className="col-md-8">
+                                <h4 className="mb-1">Electric vehicles</h4>
+                                <h5 className="text-site mb-0">AED 693 200</h5>
+                                <ul className="inline-list mb-0">
+                                    <li>
+                                        Condition:{" "}
+                                        <b>
+                                            Normal wear and tear for the age of the item, a few problems
+                                            here and there
+                                        </b>
+                                    </li>
+                                    <li>
+                                        Usage: <b>Used an average amount, as frequently as would be expected</b>
+                                    </li>
+                                    <li>
+                                        Age: <b>1-2 years</b>
+                                    </li>
+                                    <li>
+                                        Warranty: <b>Yes</b>
+                                    </li>
+                                </ul>
+                            </aside>
+
+                            <aside className="col-md-4 text-md-end">
+                                <div className="mt-2">
+                                    <button
+                                        className="btn btn-blue-light fs-6 mb-2 me-1"
+                                        onClick={() => openMessage()}
+                                    >
+                                        <i className="bi bi-envelope"></i> <span>Email</span>
+                                    </button>
+
+                                    <button
+                                        className="btn btn-primary-light fs-6 mb-2 me-1"
+                                        onClick={() => openEnquiry("P")}
+                                        id="contact_phone"
+                                    >
+                                        <i className="bi bi-phone"></i> <span>Phone</span>
+                                    </button>
+
+                                    <button
+                                        className="btn btn-success-light fs-6 mb-2"
+                                        onClick={() => openEnquiry("W")}
+                                        id="bi bi-whatsapp"
+                                    >
+                                        <i className="ri-whatsapp-line"></i> <span>Whatsapp</span>
+                                    </button>
+                                </div>
+                            </aside>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <Script
                 src={`https://maps.googleapis.com/maps/api/js?key=${process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY}&libraries=places&loading=async`}
                 strategy="afterInteractive"
@@ -256,7 +333,7 @@ const MainDetails = ({ data, authToken }) => {
                     <div className="card-body">
                         <h1 className="h4">{data?.projectData?.project?.project_title}</h1>
                         <p className="mb-2 small">
-                            <i className="ri-map-pin-line fs-5"></i> {data?.projectData?.project_location?.location_locality}
+                            <i className="bi bi-geo-alt fs-5"></i> {data?.projectData?.project_location?.location_locality}
                             &nbsp; | &nbsp; Posted On:{" "}
                             <span className="text-muted">{formatDate(data?.projectData?.project?.project_posted_date, 'long')}</span>
                         </p>
@@ -615,7 +692,7 @@ const MainDetails = ({ data, authToken }) => {
                         <p>{data?.projectData?.project_location?.location_locality}</p>
                     </div>
                     <div className="card-body">
-                        <div id="map" className="card-body d-flex justify-content-center align-items-center bg-white mb-3">
+                        <div id="map" style={{ height: '280px' }} className="card-body d-flex justify-content-center align-items-center bg-white mb-3">
                             <button className="btn btn-outline-primary" onClick={loadMap}>
                                 Show map
                             </button>
@@ -631,7 +708,7 @@ const MainDetails = ({ data, authToken }) => {
                             data-project-id="21251"
                             data-action="add"
                         >
-                            <i className="ri-flag-2-line fs-5"></i> Report this ad
+                            <i className="bi bi-flag fs-5"></i> Report this ad
                         </Link>
                     </p>
                 </div>

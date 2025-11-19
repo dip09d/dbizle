@@ -1,6 +1,5 @@
 import React from "react";
 import Card from "./PopularCategoryCard";
-import { getData } from "@/libs/getData";
 
 export default async function PopularCategories({categoryList}) {
 

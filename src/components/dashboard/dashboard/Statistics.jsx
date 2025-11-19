@@ -1,6 +1,6 @@
 import React from "react";
 
-const Statistics = ({ data }) => {
+const Statistics = ({ data,style }) => {
   console.log("stats", data);
 
   // Define your stats array dynamically using data props
@@ -32,7 +32,7 @@ const Statistics = ({ data }) => {
   ];
 
   return (
-    <div className="row gx-3">
+    <div className={`row gx-3 ${style.dashboard_staistics}`}>
       {stats.map((item, i) => (
         <article key={i} className="col-xl-3 col-lg-6 col-md-4 col-6">
           <a

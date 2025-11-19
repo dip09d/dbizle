@@ -8,7 +8,7 @@ import CustomModal from '../popup/CustomModal';
 import { callApi } from '@/utils/callApi';
 import Swal from 'sweetalert2';
 
-const AddressDetails = ({ data })=>{
+const AddressDetails = ({ data, style })=>{
    const [showModal, setShowModal] = useState(false);
    const [enquiryFor, setEnquiryFor] = useState("");
    const [fullname, setFullname] = useState("");
@@ -176,17 +176,17 @@ const AddressDetails = ({ data })=>{
                             id="contact_phone1"
                             onClick={() => handleOpenModal("P")}
                         >
-                        <i className="ri-phone-line"></i> <span id="view_phone">{ phoneView ? contactPhone : 'Phone' }</span>
+                        <i className="bi bi-phone"></i> <span id="view_phone">{ phoneView ? contactPhone : 'Phone' }</span>
                         </button>
                         : ''
                     }
 
                     {data?.projectData?.project_contact?.contact_whatsapp ? 
                         <button
-                            className="btn btn-blue-light"
+                            className="btn btn-success-light"
                             onClick={() => handleOpenModal("W")}
                         >
-                        <i className="ri-mail-line"></i> <span id="view_whatsapp">{ whatsappView ? contactWhatsapp : 'Whatsapp' }</span>
+                        <i className="bi bi-whatsapp"></i> <span id="view_whatsapp">{ whatsappView ? contactWhatsapp : 'Whatsapp' }</span>
                         </button>
                         : ''
                     }
@@ -198,7 +198,7 @@ const AddressDetails = ({ data })=>{
                         <button
                             className="btn btn-blue-light"
                         >
-                        <i className="ri-mail-line"></i> <span id="send_email" onClick={() => handleSendEmail()}>Email</span>
+                        <i className="bi bi-envelope"></i> <span id="send_email" onClick={() => handleSendEmail()}>Email</span>
                         </button>
                     </div>
                     : ''

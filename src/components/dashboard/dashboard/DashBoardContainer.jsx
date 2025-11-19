@@ -6,6 +6,7 @@ import Adsmodification from './Adsmodification';
 import JobInterviews from './JobInterviews';
 import TopAdViews from './TopAdViews';
 import { callApi } from '@/utils/callApi';
+import style from './dashboard.module.css'
 
 const DashBoardContainer = () => {
 
@@ -33,13 +34,13 @@ const DashBoardContainer = () => {
             getDashBoardData();
         }
     }, [])
-//    console.log('job_list',dashboardData?.job_list);
+    //    console.log('job_list',dashboardData?.job_list);
     return (
         <>
-            <Statistics data={dashboardData} />
+            <Statistics data={dashboardData} style={style} />
             <Adsmodification data={dashboardData} />
-            <JobInterviews data={dashboardData?.job_list || []}/>
-            <TopAdViews />
+            <JobInterviews data={dashboardData?.job_list || []} style={style} />
+            <TopAdViews style={style} />
         </>
     );
 };

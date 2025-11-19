@@ -1,12 +1,13 @@
 import React from "react";
 import Link from "next/link";
 import BannerForm from "./BannerForm";
+import Image from "next/image";
 
-export default function Banner({ categoryList = [], t }) {
+export default function Banner({ categoryList = [], t, style }) {
   return (
     <div
-      className="intro-banner"
-      data-background-image="https://beta.dbizle.com/userupload/banner/01b1bced89919c509ae0f097ab6860f2.jpg"
+      className={`${style.intro_banner} banner`}
+      // data-background-image="https://beta.dbizle.com/userupload/banner/01b1bced89919c509ae0f097ab6860f2.jpg"
     >
       <div className="container-lg">
         <div className="banner-headline text-center">
@@ -16,6 +17,15 @@ export default function Banner({ categoryList = [], t }) {
           </h5>
         </div>
         <BannerForm categoryList={categoryList} />
+      </div>
+      <div className="background_image_container">
+        <Image
+          src="https://beta.dbizle.com/userupload/banner/01b1bced89919c509ae0f097ab6860f2.jpg"
+          alt="Banner"
+          fill
+          style={{ objectFit: 'cover' }}
+          priority
+        />
       </div>
     </div>
   );

@@ -1,34 +1,40 @@
 "use client";
-import React, { useEffect } from 'react'
+import React, { useRef } from 'react'
 import Link from 'next/link'
-import { callApi } from '@/utils/callApi';
-import { useAuth } from '@/context/authContext/authContext';
 import Image from 'next/image';
 import LanguageSwitcher from './LanguageSwitcher';
+import Cookies from 'js-cookie';
+import { useRouter } from 'next/navigation';
+import useToggle from '@/hoocks/useToggle';
 
 const UserLoginSection = ({ isLoginLayout, data: user }) => {
-  const { setUser } = useAuth();
-  // const user = {}
+  const router = useRouter();
+  const userMenuRef = useRef(null);
+  const { value: toggleValue, setValue, toggle } = useToggle({ userMenu: false, profileMenu: false});
 
-  // const getuserData = async () => {
-  //   try {
-  //     const res = await callApi({
-  //       api: '/get_user_login',
-  //       method: 'GET'
-  //     })
-  //     console.log("res", res);
-  //   } catch (error) {
-  //     console.log(error?.message || "something went wrong")
-  //   }
-  // }
+  React.useEffect(() => {
+  function handleClickOutside(event) {
+    if (userMenuRef.current && !userMenuRef.current.contains(event.target)) {
+      setValue(prev => ({
+        ...prev,
+        userMenu: false,
+        profileMenu: false
+      }));
+    }
+  }
 
-  // useEffect(() => {
-  //   if(typeof window != 'undefined') {
-  //     getuserData();
+  document.addEventListener("mousedown", handleClickOutside);
+  return () => {
+    document.removeEventListener("mousedown", handleClickOutside);
+  };
+}, [setValue]);
 
-  //   }
-  // }, [])
-  // console.log("header user", user);
+
+  const handleLogout = () => {
+    Cookies.remove("authToken");
+    router.push("/");
+  }
+
 
   return (
     <div className="right-side">
@@ -111,7 +117,7 @@ const UserLoginSection = ({ isLoginLayout, data: user }) => {
             <>
               <div className="header-widget hide-under-991">
 
-                <div className="header-notifications user-menu">
+                <div ref={userMenuRef} className={`header-notifications user-menu ${toggleValue?.userMenu ? 'active' : ''}`} onClick={() => toggle('userMenu')}>
                   <div className="header-notifications-trigger">
 
                     <a href="javascript:void(0)" className="dataprofile-bb margin-left-15 margin-right-15">
@@ -141,10 +147,13 @@ const UserLoginSection = ({ isLoginLayout, data: user }) => {
                         </a>
                       </li>
                       <li>
-                        <a href="javascript:void(0)" className="my-profile">
+                        <a role="button" className="my-profile" onClick={(e) => {
+                          e.stopPropagation();
+                          toggle("profileMenu")
+                        }}>
                           <i className="ri-user-line"></i> My Profile <i className="bi bi-chevron-down"></i>
                         </a>
-                        <ul className="my-profile-dropdown ps-3" style={{ display: "none" }}>
+                        <ul className="my-profile-dropdown ps-3" style={{ display: toggleValue?.profileMenu ? "block" : "none" }}>
                           <li>
                             <a href="/my-profile" className="my-profile">
                               <i className="ri-arrow-right-line"></i> My Profile
@@ -189,7 +198,7 @@ const UserLoginSection = ({ isLoginLayout, data: user }) => {
                         </a>
                       </li>
                       <li>
-                        <a href="https://beta.dbizle.com/logout/">
+                        <a role="button" onClick={handleLogout}>
                           <i className="ri-logout-circle-line"></i> Logout
                         </a>
                       </li>
@@ -244,16 +253,14 @@ const UserLoginSection = ({ isLoginLayout, data: user }) => {
         )}
       </div>
 
-      {/* Mobile Navigation Button */}
       <span className="mmenu-trigger">
         <button className="hamburger hamburger--collapse" type="button">
           <span className="hamburger-inner"></span>
         </button>
       </span>
 
-      {/* Category Navigation Button */}
       <a href="javascript:void(0)" className="cat-trigger">
-        <i className="icon-feather-more-vertical"></i>
+        <i className="bi bi-three-dots-vertical"></i>
       </a>
     </div>
   )

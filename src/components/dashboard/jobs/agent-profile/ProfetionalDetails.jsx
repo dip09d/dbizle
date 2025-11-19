@@ -20,7 +20,7 @@ const languageOptions = [
   { value: "gujarati", label: "Gujarati" },
 ];
 
-const ProfetionalDetails = ({ profileData }) => {
+const ProfetionalDetails = ({ profileData, style }) => {
   const { formData, setFormData, handleChange, checkRequiredValidation, errors, reset } = useForm();
   const [isEditing, setIsEditing] = useState(false);
 
@@ -55,7 +55,7 @@ const ProfetionalDetails = ({ profileData }) => {
   };
 
   return (
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.professional_details}`}>
       <div className="headline d-flex">
         <h4>Professional Details</h4>
         <a
@@ -63,7 +63,7 @@ const ProfetionalDetails = ({ profileData }) => {
           className="gray ico float-end edit_professional_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
 

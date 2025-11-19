@@ -7,6 +7,7 @@ import Education from "./Education";
 import Certificate from "./Certificate";
 import Resume from "./Resume";
 import WorkExperience from "./WorkExperience";
+import style from './jobseaker.module.css'
 
 
 const basicInfo = {
@@ -118,19 +119,19 @@ export default function ProfileContainer() {
 
   return (
     <>
-      <BasicInfo profileData={profileData} />
+      <BasicInfo profileData={profileData} style={style}/>
 
-      <CareerEmployment profileData={profileData} />
+      <CareerEmployment profileData={profileData} style={style}/>
 
-      <Skills profileData={profileData} />
+      <Skills profileData={profileData} style={style}/>
 
-      <Education profileData={profileData} />
+      <Education profileData={profileData} style={style}/>
 
-      <Certificate profileData={profileData} />
+      <Certificate profileData={profileData} style={style}/>
 
-      <Resume profileData={profileData} />
+      <Resume profileData={profileData} style={style}/>
 
-      <WorkExperience profileData={profileData} />
+      <WorkExperience profileData={profileData} style={style}/>
 
     </>
   );

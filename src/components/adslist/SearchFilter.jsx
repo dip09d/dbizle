@@ -72,7 +72,6 @@ const SearchFilter = () => {
 		}
 	}, [pathname])
 
-	console.log("filter data", filterData);
 
 	const handleCheckBoxChange = (key, e) => {
 		const isChecked = e.target.checked;

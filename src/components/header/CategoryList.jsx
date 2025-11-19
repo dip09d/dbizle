@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
+import style from './header.module.css';
 
 export default function CategoryList({ categoryList }) {
   if (!categoryList || categoryList.length === 0) {
@@ -8,7 +9,7 @@ export default function CategoryList({ categoryList }) {
   }
 
   return (
-    <div className="allCategory">
+    <div className={style.allCategory}>
       <div className="headerCat">
         <div className="filter-header d-lg-none">
           <h3>

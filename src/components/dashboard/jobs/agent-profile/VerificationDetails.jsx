@@ -1,7 +1,7 @@
 import useForm from "@/hoocks/useForm";
 import React, { useState } from "react";
 
-const VerificationDetails = ({ profileData }) => {
+const VerificationDetails = ({ profileData, style }) => {
   const { formData, setFormData, handleChange, checkRequiredValidation, resetForm } = useForm({
     documents: profileData?.verificationDetails?.fields || [],
   });
@@ -54,7 +54,7 @@ const VerificationDetails = ({ profileData }) => {
   };
 
   return (
-    <div className="dashboard-box mb-0">
+    <div className={`dashboard-box mb-0 ${style.verification_details}`}>
       <div className="headline d-flex">
         <h4>Verification Details</h4>
         <a
@@ -62,7 +62,7 @@ const VerificationDetails = ({ profileData }) => {
           className="gray ico float-end edit_verification_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
 
@@ -142,7 +142,7 @@ const VerificationDetails = ({ profileData }) => {
                       className="btn btn-danger"
                       onClick={() => handleDeleteDoc(i)}
                     >
-                      <i className="ri-delete-bin-5-fill"></i>
+                      <i className="bi bi-trash-fill"></i>
                     </button>
                   </div>
 

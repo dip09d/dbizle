@@ -67,7 +67,7 @@ const BannerForm = ({ categoryList = [] }) => {
     <div className="searchBox">
       {/* Category Tabs */}
       <ul>
-        {categories.map((cat) => (
+        {categories.map((cat, i) => (
           <li key={cat.category_id}>
             <Link
               href="#"
@@ -85,7 +85,7 @@ const BannerForm = ({ categoryList = [] }) => {
                   />
                 </span>
               )}
-              <span className="catName">{cat.category_name}</span>
+              <span className={`catName ${i == 0 ? 'd-block m-0' : ''}`}>{cat.category_name}</span>
             </Link>
           </li>
         ))}
@@ -126,9 +126,9 @@ const BannerForm = ({ categoryList = [] }) => {
           </div>
 
           <div className="intro-search-button">
-            <button type="submit" className="btn btn-primary btn-lg" onClick={handleSearchBtnClick}>
+            <Link href="/ads-list" className="btn btn-primary btn-lg">
               Search
-            </button>
+            </Link>
           </div>
         </div>
       </form>

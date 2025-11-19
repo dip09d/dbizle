@@ -3,10 +3,10 @@ import Link from "next/link";
 import Image from "next/image";
 import AddressDetails from './AddressDetails';
 
-const ProfileDetails = ({ data }) => {
+const ProfileDetails = ({ data, style }) => {
     return (
         <aside className="col-xxl-3 col-lg-4 col-12">
-            <AddressDetails data={data} />
+            <AddressDetails data={data} style={style} />
 
             {/* Safety Tips Card */}
             <div className="card border-0 shadow-sm mb-4">

@@ -1,0 +1,242 @@
+.personal_details {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.personal_details :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.personal_details :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.personal_details :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.personal_details :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.personal_details :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.personal_details :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.personal_details :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.personal_details :global(.form-floating > .form-control:focus ~ label::after),
+.personal_details :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.personal_details :global(.form-floating > .form-control-plaintext ~ label::after).personal_details :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+
+
+.business_details {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.business_details :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.business_details :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.business_details :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.business_details :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.business_details :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.business_details :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.business_details :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.business_details :global(.form-floating > .form-control:focus ~ label::after),
+.business_details :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.business_details :global(.form-floating > .form-control-plaintext ~ label::after).business_details :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+
+.professional_details {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.professional_details :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.professional_details :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.professional_details :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.professional_details :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.professional_details :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.professional_details :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.professional_details :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.professional_details :global(.form-floating > .form-control:focus ~ label::after),
+.professional_details :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.professional_details :global(.form-floating > .form-control-plaintext ~ label::after).professional_details :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}
+
+.verification_details {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+
+}
+
+.verification_details :global(.headline.d-flex) {
+
+    align-items: center;
+    justify-content: space-between;
+}
+
+.verification_details :global(.headline) {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+
+}
+
+.verification_details :global(.headline h4) {
+    margin-bottom: 0;
+}
+
+.verification_details :global(.headline.d-flex a.ico) {
+    background-color: rgb(249.8, 213.6, 213.6);
+    border-radius: 50%;
+    height: 24px;
+    width: 24px;
+    text-align: center;
+}
+
+.verification_details :global(.content.with-padding) {
+    padding: 1rem;
+}
+
+.verification_details :global(.submit-field) {
+    margin-bottom: 1.25rem;
+}
+
+.verification_details :global(p:last-child) {
+    margin-bottom: 0;
+}
+
+.verification_details :global(.form-floating > .form-control:focus ~ label::after),
+.verification_details :global(.form-floating > .form-control:not(:placeholder-shown) ~ label::after),
+.verification_details :global(.form-floating > .form-control-plaintext ~ label::after).verification_details :global(.form-floating > .form-select ~ label::after) {
+    position: absolute;
+    inset: 0.625rem 0.375rem;
+    z-index: -1;
+    height: 1.5em;
+    content: "";
+    background-color: #fff;
+    border-radius: 0.25rem;
+}

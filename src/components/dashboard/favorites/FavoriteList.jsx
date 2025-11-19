@@ -7,6 +7,7 @@ import Image from 'next/image';
 import { Modal, Button, Spinner } from 'react-bootstrap';  // ✅ React-Bootstrap
 import { callApi } from '@/utils/callApi';
 import { ads_noimage } from "@/constants";
+import style  from "./favorite.module.css"
 
 const FavouriteAds = () => {
   const [favList, setFavList] = useState([]);
@@ -91,7 +92,7 @@ const FavouriteAds = () => {
 
   return (
     <>
-      <div className="dashboard-box">
+      <div className={`dashboard-box ${style.favourite}`}>
         <div className="headline">
           <h5>My Favourite Advertisement</h5>
         </div>
@@ -149,11 +150,11 @@ const FavouriteAds = () => {
 
                   <div className="buttons-to-right">
                     <button
-                      className="btn btn-outline-danger btn-sm fs-5 ico mark_fav"
+                      className="btn btn-sm btn-outline-danger ico del_fav"
                       onClick={() => openDeleteModal(ad.project_id)}
                       title="Remove"
                     >
-                      <i className="ri-delete-bin-fill"></i>
+                      <i className="bi bi-trash"></i>
                     </button>
                   </div>
                 </li>

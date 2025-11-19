@@ -1,7 +1,7 @@
 import useForm from "@/hoocks/useForm";
 import React, { useState } from "react";
 
-const WorkExperience = ({ profileData }) => {
+const WorkExperience = ({ profileData, style }) => {
   const initialData = profileData?.work || [];
   const { formData, setFormData, checkRequiredValidation } = useForm(initialData);
   const [isEditing, setIsEditing] = useState(false);
@@ -50,7 +50,7 @@ const WorkExperience = ({ profileData }) => {
   };
 
   return (
-    <div className="dashboard-box">
+    <div className={`dashboard-box ${style.work_experience}`}>
       <div className="headline d-flex">
         <h4>Work Experience</h4>
         <a
@@ -58,7 +58,7 @@ const WorkExperience = ({ profileData }) => {
           className="gray ripple-effect ico float-end edit_info"
           onClick={() => setIsEditing(!isEditing)}
         >
-          <i className="ri-pencil-fill"></i>
+          <i className="bi bi-pencil-fill"></i>
         </a>
       </div>
 
@@ -288,7 +288,7 @@ const WorkExperience = ({ profileData }) => {
                         className="btn btn-danger btn-sm mt-md-2"
                         onClick={() => handleRemoveExperience(index)}
                       >
-                        <i className="ri-delete-bin-fill fs-5"></i>
+                        <i className="bi bi-trash-fill fs-5"></i>
                       </button>
                     </div>
                   </div>
@@ -302,10 +302,10 @@ const WorkExperience = ({ profileData }) => {
                 className="btn btn-outline-secondary btn-sm"
                 onClick={handleAddExperience}
               >
-                <i className="ri-add-line fs-4"></i> Add Industry
+                <i className="bi bi-plus fs-4"></i> Add Industry
               </button>
             </div>
-          </div>
+          
 
           <button
             className="btn btn-primary me-2 skillsUpdateBTN"
@@ -316,6 +316,7 @@ const WorkExperience = ({ profileData }) => {
           <a role="button" className="btn btn-secondary" onClick={handleCancel}>
             Cancel
           </a>
+          </div>
         </>
       )}
     </div>

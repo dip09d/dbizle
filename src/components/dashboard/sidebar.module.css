@@ -1,0 +1,97 @@
+.dashboard_sidebar {
+    flex: 0 0 280px;
+    background-color: #fff;
+    border-radius: 0.25rem;
+    position: relative;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    z-index: 99;
+}
+
+.dashboard_sidebar :global(.dashboard-nav) {
+    display: block;
+    z-index: 11;
+    padding-bottom: 10px;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul) {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li.active) {
+    background-color: rgba(229, 48, 48, 0.05);
+    border-color: #e53030;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li) {
+    border-inline-start: 2px solid transparent;
+    display: block;
+    transition: 0.3s;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li.active a) {
+    color: #e53030;
+    font-weight: 500;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li a) {
+    color: #212529;
+    display: block;
+    padding: 0.5rem 1rem;
+    transition: 0.3s;
+    cursor: pointer;
+    position: relative;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li.active a i) {
+    color: #e53030;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li.active-submenu) {
+    background-color: #f8f9fa;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li a i) {
+    font-size: 1.25rem;
+    color: #e53030;
+    transition: 0.3s;
+    position: relative;
+    top: 2px;
+    min-width: 22px;
+    display: inline-block;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li.active-submenu ul) {
+    visibility: visible;
+    padding: 0 0 0.25rem 0;
+    line-height: 24px;
+    opacity: 1;
+    max-height: 200px;
+    pointer-events: all;
+}
+
+
+.dashboard_sidebar :global(.dashboard-nav ul li ul) {
+    padding: 0;
+    margin: 0;
+    visibility: hidden;
+    max-height: 0;
+    opacity: 0;
+    line-height: 0;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li ul li) {
+    padding-inline-start: 50px;
+    background-color: transparent;
+    position: relative;
+    margin: 0;
+}
+
+.dashboard_sidebar :global(.dashboard-nav ul li ul li a) {
+    color: #212529 !important;
+    font-size: 0.875rem;
+    padding: 0.5rem 0;
+}

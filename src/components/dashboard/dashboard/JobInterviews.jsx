@@ -1,6 +1,6 @@
 import React from 'react';
 
-const JobInterviews = ({ data = [] }) => {
+const JobInterviews = ({ data = [], style }) => {
   // Convert raw API job_list to display-ready data
   //  console.log('89ujuiji',data);
 
@@ -46,7 +46,7 @@ const JobInterviews = ({ data = [] }) => {
   });
 
   return (
-    <div className="dashboard-box main-box-in-row">
+    <div className={`dashboard-box main-box-in-row ${style.dashboard_job}`}>
       <div className="headline">
         <h3>Call For Interview</h3>
       </div>
@@ -73,16 +73,16 @@ const JobInterviews = ({ data = [] }) => {
                       <div className="job-listing-footer">
                         <ul>
                           <li>
-                            <i className="icon-feather-map-pin"></i>{' '}
+                            <i className="bi bi-geo-alt"></i>{' '}
                             {item.location}
                           </li>
                           <li>
-                            <i className="icon-feather-calendar"></i>{' '}
+                            <i className="bi bi-calendar"></i>{' '}
                             {item.date}
                           </li>
                           {item.schedule && (
                             <li>
-                              <i className="icon-feather-clock"></i> Schedule:{' '}
+                              <i className="bi bi-clock"></i> Schedule:{' '}
                               <span className="text-success">
                                 {item.schedule}
                               </span>

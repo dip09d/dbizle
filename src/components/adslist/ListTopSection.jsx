@@ -65,7 +65,7 @@ const ListTopSection = ({ fullRes }) => {
                         href="javascript:void(0)"
                         className="btn btn-sm btn-primary mobile-filter-btn d-lg-none"
                     >
-                        <i className="icon-feather-filter"></i>
+                        <i className="bi bi-funnel"></i>
                     </a>
 
                     <div className="sort-by sortby-group d-flex align-items-center">

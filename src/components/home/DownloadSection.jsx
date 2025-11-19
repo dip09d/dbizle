@@ -2,19 +2,18 @@
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import style from "./home.module.css"
 
 export default function DownloadApp() {
   return (
-    <section className="section download-app pb-0">
+    <section className={`section ${style.download_app} pb-0`}>
       <div className="container-lg">
         <div className="row align-items-end">
-          {/* Left Side - Text + Buttons */}
           <aside className="col-lg-8 col-12">
             <div className="section-headline">
               <h3>Download our App now</h3>
 
               <div className="d-flex gap-3">
-                {/* Google Play */}
                 <div className="app">
                   <Link
                     href="https://play.google.com/store/apps/details?id=io.dbizle.cap&hl=en"
@@ -30,7 +29,6 @@ export default function DownloadApp() {
                   </Link>
                 </div>
 
-                {/* App Store */}
                 <div className="app position-relative">
                   <Link href="#">
                     <Image
@@ -47,7 +45,6 @@ export default function DownloadApp() {
             </div>
           </aside>
 
-          {/* Right Side - App Image */}
           <aside className="col-lg-4 col-12 d-none d-lg-block">
             <Image
               src="https://beta.dbizle.com/themes/default/assets/images/dbizle-app.png"

@@ -1,16 +1,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
+import style from "./footer.module.css"
 
 export default function Footer({ states = [], categoryList = [] }) {
   return (
-    <footer className="full-footer" id="footer">
-      {/* Footer Middle Section */}
+    <footer className={`${style.full_footer}`} id="footer">
       <div className="footer-middle-section">
         <div className="container">
           <div className="row">
 
-            {/* Company Links */}
             <div className="col-lg-3 col-md-4">
               <div className="footer-links">
                 <h5>Company</h5>
@@ -26,7 +25,6 @@ export default function Footer({ states = [], categoryList = [] }) {
               </div>
             </div>
 
-            {/* City Links (Dynamic) */}
 
             <div className="col-lg-3 col-md-4">
               <div className="footer-links">
@@ -48,7 +46,6 @@ export default function Footer({ states = [], categoryList = [] }) {
               </div>
             </div>
 
-            {/* Main Categories (Dynamic) */}
             <div className="col-lg-3 col-md-4">
               <div className="footer-links">
                 <h5>Main Categories</h5>
@@ -69,29 +66,27 @@ export default function Footer({ states = [], categoryList = [] }) {
               </div>
             </div>
 
-            {/* Social & App Links */}
             <div className="col-lg-3 col-md-4">
               <div className="footer-links">
                 <h5>Social Network</h5>
                 <ul className="footer-social-links mb-4">
                   <li>
                     <Link href="https://www.facebook.com/DbizleClassified" target="_blank">
-                      <i className="ri-facebook-fill"></i>
+                      <i className="bi bi-facebook"></i>
                     </Link>
                   </li>
                   <li>
                     <Link href="https://www.instagram.com/dbizleclassified/" target="_blank">
-                      <i className="ri-instagram-fill"></i>
+                      <i className="bi bi-instagram"></i>
                     </Link>
                   </li>
                   <li>
                     <Link href="https://www.linkedin.com/company/dbizle/" target="_blank">
-                      <i className="ri-linkedin-fill"></i>
+                      <i className="bi bi-linkedin"></i>
                     </Link>
                   </li>
                 </ul>
 
-                {/* App Buttons */}
                 <div className="app mb-2">
                   <Link
                     href="https://play.google.com/store/apps/details?id=io.dbizle.cap"
@@ -135,7 +130,6 @@ export default function Footer({ states = [], categoryList = [] }) {
         </div>
       </div>
 
-      {/* Footer Bottom Section */}
       <div className="footer-bottom-section">
         <div className="container">
           <p>© 2025 <strong>dbizle.com</strong>. All Rights Reserved.</p>

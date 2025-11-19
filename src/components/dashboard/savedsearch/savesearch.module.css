@@ -1,0 +1,98 @@
+.save_search {
+    display: block;
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1rem;
+    position: relative;
+}
+
+.save_search :global(.headline){
+    border-bottom: 1px solid rgba(0, 0, 0, 0.175);
+    display: block;
+    padding: 0.75rem 1rem;
+    position: relative;
+}
+.save_search :global(.headline h5){
+    margin-bottom: 0;
+}
+.save_search :global(ul.dashboard-box-list){
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.save_search :global(.dashboard-box-list){
+    box-shadow: none;
+}
+.save_search :global(ul.dashboard-box-list > li) {
+    border-bottom: 1px solid #e4e4e4;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    flex-flow: row wrap;
+    transition: 0.3s;
+}
+
+.save_search :global(ul > li) {
+    position: relative;
+}
+.save_search :global(.job-listing) {
+    display: block;
+    border-radius: 4px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    margin-bottom: 35px;
+    background-color: #fff;
+    transition: 0.3s;
+    position: relative;
+}
+
+.save_search :global(.job-listing) {
+    box-shadow: none;
+    padding: 0;
+    margin: 0;
+    background-color: transparent;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.save_search :global(.job-listing .job-listing-details) {
+
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.save_search :global(.job-listing .job-listing-details) {
+    box-shadow: none;
+    padding: 0;
+    align-items: center;
+    flex: 1;
+
+}
+.save_search :global(.job-listing .job-listing-details .job-listing-description) {
+
+    padding-top: 0;
+}
+
+.save_search :global(.job-listing .job-listing-details .job-listing-description) {
+
+    flex: 1;
+}
+.save_search :global(.job-listing .job-listing-details h5 a) {
+
+    color: #6c757d;
+}
+.save_search :global(.buttons-to-right) {
+    right: 1rem;
+
+}
+
+.save_search :global(.buttons-to-right) {
+    position: absolute;
+    transition: 0.3s;
+
+}

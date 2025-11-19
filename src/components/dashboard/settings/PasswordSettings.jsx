@@ -1,9 +1,10 @@
 "use client"
 import React from 'react'
+import style from './settings.module.css'
 
 const PasswordSettings = () => {
     return (
-        <div className="dashboard-box">
+        <div className={`dashboard-box ${style.password}`}>
             {/* Headline */}
             <div className="headline d-flex">
                 <h4>Password</h4>
@@ -13,7 +14,7 @@ const PasswordSettings = () => {
                     data-tippy-placement="top"
                     title="Edit"
                 >
-                    <i className="ri-pencil-fill"></i>
+                    <i className="bi bi-pencil-fill"></i>
                 </a>
             </div>
 

@@ -4,7 +4,7 @@ import React, { useRef, useState } from 'react'
 
 
 
-const Certificate = ({ profileData }) => {
+const Certificate = ({ profileData, style }) => {
     const { formData, setFormData, handleChange, checkRequiredValidation, errors } = useForm(profileData?.certificate);
     const [isEditing, setIsEditing] = useState(false);
     const fileRef = useRef();
@@ -82,7 +82,7 @@ const Certificate = ({ profileData }) => {
         }
     }
     return (
-        <div className="dashboard-box">
+        <div className={`dashboard-box ${style.certificate}`}>
             <div className="headline d-flex">
                 <h4>Certificate</h4>
                 <a
@@ -90,7 +90,7 @@ const Certificate = ({ profileData }) => {
                     className="gray ripple-effect ico float-end edit_info"
                     onClick={() => setIsEditing(!isEditing)}
                 >
-                    <i className="ri-pencil-fill"></i>
+                    <i className="bi bi-pencil-fill"></i>
                 </a>
             </div>
             {!isEditing && (
@@ -122,7 +122,7 @@ const Certificate = ({ profileData }) => {
                                             rel="noopener noreferrer"
                                             title="View PDF"
                                         >
-                                            <i className="icon-feather-file-text"></i>
+                                            <i className="bi bi-file-text"></i>
                                         </a>
                                     </td>
                                 </tr>
@@ -138,7 +138,7 @@ const Certificate = ({ profileData }) => {
                                             download
                                             title="Download Image"
                                         >
-                                            <i className="icon-feather-download-cloud"></i>
+                                            <i className="bi bi-cloud-download"></i>
                                         </a>
                                     </td>
                                 </tr>
@@ -259,7 +259,7 @@ const Certificate = ({ profileData }) => {
 
                                     <div className="col-md-auto">
                                         <button type="button" className="btn btn-danger mt-1">
-                                            <i className="ri-delete-bin-fill fs-5"></i>
+                                            <i className="bi bi-trash-fill fs-5"></i>
                                         </button>
                                     </div>
                                 </div>
@@ -268,7 +268,7 @@ const Certificate = ({ profileData }) => {
 
                         <div className="mb-3">
                             <button type="button" className="btn btn-outline-secondary btn-sm">
-                                <i className="ri-add-line fs-4"></i> Add Certificate
+                                <i className="bi bi-plus fs-4"></i> Add Certificate
                             </button>
                         </div>
 
